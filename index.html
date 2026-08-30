@@ -6,20 +6,20 @@
 <title>임준출육 채팅방 이용 규칙</title>
 <style>
   :root{
-    --beige:#f7f1e8;
-    --beige-deep:#efe4d2;
-    --brown:#8a6d55;
-    --brown-deep:#6b4f3b;
-    --pink:#f3c9ce;
-    --pink-deep:#e2a0ab;
-    --text:#5b4636;
+    --bg:#f7f2fb;
+    --purple-deep:#8066ac;
+    --purple-mid:#a68cc9;
+    --purple-light:#e7daf2;
+    --purple-pale:#f2ecf8;
+    --text:#4a3f5c;
+    --text-soft:#6d6280;
   }
   *{box-sizing:border-box;}
   body{
     margin:0;
     padding:0;
     font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-    background:linear-gradient(180deg,var(--beige) 0%,var(--beige-deep) 100%);
+    background:linear-gradient(180deg,#f7f2fb 0%,#efe4f7 100%);
     color:var(--text);
     display:flex;
     justify-content:center;
@@ -28,180 +28,239 @@
   .page{
     max-width:640px;
     width:100%;
-    background:#fffdf9;
+    background:#fffdfc;
     border-radius:24px;
-    box-shadow:0 8px 24px rgba(139,109,85,0.15);
+    box-shadow:0 8px 28px rgba(128,102,172,0.18);
     overflow:hidden;
-    border:1px solid var(--beige-deep);
+    border:1px solid var(--purple-light);
   }
   .header{
-    background:linear-gradient(135deg,var(--pink) 0%,var(--pink-deep) 100%);
-    padding:36px 28px 32px;
+    background:linear-gradient(135deg,var(--purple-light) 0%,#d7c3ec 100%);
+    padding:36px 28px 30px;
     text-align:center;
-    position:relative;
   }
-  .header .clovers{
-    font-size:22px;
+  .header .icons{
+    font-size:20px;
     letter-spacing:6px;
     opacity:0.85;
-    margin-bottom:8px;
+    margin-bottom:10px;
   }
   .header h1{
     margin:0;
-    font-size:22px;
-    color:var(--brown-deep);
+    font-size:21px;
+    color:var(--purple-deep);
     font-weight:800;
     letter-spacing:-0.5px;
   }
   .header .sub{
-    margin-top:6px;
+    margin-top:8px;
     font-size:13px;
-    color:var(--brown-deep);
-    opacity:0.75;
+    color:var(--text-soft);
   }
   .body{
-    padding:28px 24px 8px;
+    padding:26px 22px 6px;
   }
   .rule{
     display:flex;
     gap:14px;
-    padding:16px 14px;
+    padding:18px 16px;
     margin-bottom:12px;
-    background:var(--beige);
+    background:var(--purple-pale);
     border-radius:16px;
-    border:1px solid var(--beige-deep);
+    border:1px solid var(--purple-light);
   }
   .rule .num{
     flex:0 0 auto;
-    width:30px;
-    height:30px;
+    width:28px;
+    height:28px;
     border-radius:50%;
-    background:var(--brown);
+    background:var(--purple-deep);
     color:#fff;
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:14px;
+    font-size:13px;
     font-weight:700;
+    margin-top:1px;
   }
   .rule .content{
     font-size:14.5px;
-    line-height:1.65;
-    color:var(--text);
+    line-height:1.7;
+  }
+  .rule .headline{
+    font-weight:800;
+    color:var(--purple-deep);
+    display:block;
+    margin-bottom:6px;
+  }
+  .rule .desc{
+    color:var(--text-soft);
     white-space:pre-line;
   }
-  .rule.emph{
-    background:linear-gradient(135deg,#fff 0%,var(--pink) 120%);
-    border:1px solid var(--pink-deep);
+  .hl{
+    font-weight:800;
+    color:var(--purple-deep);
   }
-  .rule.emph .num{
-    background:var(--pink-deep);
+  .highlight{
+    background:linear-gradient(transparent 55%, var(--purple-light) 55%);
+    padding:0 1px;
+  }
+  .pill{
+    display:inline-block;
+    background:var(--purple-deep);
+    color:#fff;
+    font-size:12px;
+    font-weight:800;
+    padding:3px 11px;
+    border-radius:999px;
+    margin-left:4px;
+    white-space:nowrap;
+  }
+  .sub-list{
+    margin-top:10px;
+    background:#fffdfc;
+    border:1px dashed var(--purple-mid);
+    border-radius:12px;
+    padding:12px 14px;
+  }
+  .sub-list .sub-item{
+    font-size:13.5px;
+    line-height:1.6;
+    color:var(--text);
+    display:flex;
+    gap:6px;
+  }
+  .sub-list .sub-item + .sub-item{
+    margin-top:6px;
+  }
+  .closing{
+    text-align:center;
+    font-size:14px;
+    color:var(--text);
+    font-weight:700;
+    padding:8px 16px 4px;
   }
   .warning-box{
-    margin:20px 14px 28px;
+    margin:18px 14px 26px;
     padding:18px 16px;
     border-radius:16px;
-    background:var(--brown-deep);
-    color:#fdf6ee;
+    background:var(--purple-deep);
+    color:#fdf9ff;
     font-size:13.5px;
     line-height:1.7;
     text-align:center;
   }
-  .hl{
-    font-weight:800;
-    color:var(--brown-deep);
-  }
-  .hl-color{
-    font-weight:800;
-    color:var(--pink-deep);
+  .cta{
+    display:block;
+    margin:0 22px 20px;
+    padding:15px;
+    text-align:center;
+    background:linear-gradient(135deg,var(--purple-deep) 0%,#a68cc9 100%);
+    color:#fff;
+    font-weight:700;
+    font-size:14.5px;
+    text-decoration:none;
+    border-radius:14px;
+    box-shadow:0 6px 16px rgba(128,102,172,0.35);
   }
   .footer{
     text-align:center;
-    padding:20px 16px 32px;
-    font-size:12px;
-    color:var(--brown);
-    opacity:0.7;
-  }
-  .footer .clovers{
-    font-size:16px;
-    letter-spacing:4px;
-    margin-bottom:6px;
-    opacity:0.6;
+    padding:4px 16px 30px;
+    font-size:11.5px;
+    color:var(--text-soft);
+    opacity:0.8;
   }
 </style>
 </head>
 <body>
   <div class="page">
     <div class="header">
-      <div class="clovers">🍀 👶🏻 🍀</div>
+      <div class="icons">🍀 👶🏻 🍀</div>
       <h1>임준출육 채팅방 이용 규칙</h1>
-      <div class="sub">서로 응원하고 함께 준비해나가는 공간입니다</div>
+      <div class="sub">서로 응원하고 함께 준비해나가는 공간입니다.</div>
     </div>
 
     <div class="body">
       <div class="rule">
         <div class="num">1</div>
-        <div class="content">광고·홍보는 사전 문의 필수 (방장 프로필로 대화 요청)</div>
+        <div class="content">
+          <span class="headline">입장 직후 개인적인 고민·하소연·개인 상황 및 임신 관련 질문은 잠시 자제해주세요.</span>
+          <span class="desc"><span class="hl">입장 당일에는 본인 증상을 기준으로 한 임신 극초기 증상 질문 및 임테기 관련 질문, 사진 공유를 금지</span>합니다.
+서로 응원하고 함께 준비해나가는 취지의 공간입니다.
+<span class="highlight">특정 이야기만 공유 또는 고민 상담이나 준비 관련 질문 후 바로 나가시는 경우가 반복되어 안내드립니다.</span>
+모두가 함께 소통하고 정보를 나눌 수 있도록 배려 부탁드립니다.</span>
+        </div>
       </div>
 
       <div class="rule">
         <div class="num">2</div>
-        <div class="content">서로 존중하는 대화를 부탁드립니다</div>
+        <div class="content">
+          <span class="headline">임테기 결과 소통은 배란 12일차 이후부터 부탁드립니다. 🤍</span>
+          <span class="desc">👉 사진 및 결과 공유 시 <span class="hl">"단호박이에요", "희미하게 보여요", "어제 해봤는데 단호박이더라구요." 등의 표현도 포함</span>됩니다.
+자세한 방법은 임준출육 공지 내 <span class="hl">「임테기 판독 요청 안내」</span>를 꼭 확인해주세요.</span>
+        </div>
       </div>
 
       <div class="rule">
         <div class="num">3</div>
-        <div class="content"><span class="hl">입장 당일 본인 증상 기준으로 임신 극초기 증상 질문 및 테스터기 질문, 사진 공유 금지</span> ⭐⭐⭐⭐⭐</div>
+        <div class="content">
+          <span class="headline">질문 전 공식 사이트나 검색창을 먼저 확인해주세요.</span>
+          <span class="desc"><span class="hl">질문에 답변을 받으셨다면 꼭 확인</span>해주시고, <span class="hl">질문 전 공식 사이트나 검색창을 먼저 확인한 후 질문 부탁</span>드립니다.
+채팅 벽타기를 하더라도 기존 답변을 먼저 모두 확인해주시고, 그래도 모르실 때 다시 질문해주세요. <span class="pill">🙅‍♀️ 핑프 사절</span></span>
+          <div class="sub-list">
+            <div class="sub-item">1️⃣ 모든 증상은 개인차가 크니 답변은 참고만 해주세요.</div>
+            <div class="sub-item">2️⃣ 답변자는 개인 경험을 바탕으로 자유롭게 공유하시되 사람마다 다를 수 있음을 고려해주세요.</div>
+            <div class="sub-item">3️⃣ 질문자는 꼭 감사인사 부탁드립니다 🙏🏻</div>
+          </div>
+        </div>
       </div>
 
       <div class="rule">
         <div class="num">4</div>
-        <div class="content"><span class="hl">임테기 결과소통은 배란12일차 이후부터</span> 부탁드립니다. 🤍
-👉 사진 및 결과 - 단호박이에요, 희미하게보여요 등..
-(자세한 방법은 임준출육 공지 안에 있는 임테기 판독 요청 안내 확인해주세요.)</div>
+        <div class="content">
+          <span class="headline">채팅방에서 임밍아웃 또는 병원 확인을 하신 분은 임신&육아방 입장 전까지 임신 근황 공유를 조금만 배려해주세요. 👼🏻🙏🏻</span>
+          <span class="desc">급한 질문이 아닌 이상, 준비중이신 다른 회원분들을 위해 임신 관련 근황 공유는 잠시 배려 부탁드립니다.</span>
+        </div>
       </div>
 
       <div class="rule">
         <div class="num">5</div>
-        <div class="content"><span class="hl">입장 직후 개인 고민·하소연·개인 상황 공유는 잠시 자제</span>해주세요.
-서로 응원하고 함께 준비해나가는 취지의 공간입니다. <span class="hl">특정 이야기만 공유 후 바로 나가시는 경우가 반복되어 안내드립니다.</span></div>
+        <div class="content">
+          <span class="headline">입장 후 주 1회 이상 채팅 참여를 부탁드립니다. 😊</span>
+          <span class="desc">우리방은 채팅 분석기를 통해 마지막 채팅일을 확인하고 있으며, <span class="hl">장기간 미활동 인원은 사전 예고 없이 정리될 수 있습니다.</span>
+<span class="highlight">소통방에 입장하신 만큼 다양한 정보와 경험을 함께 나누며 활발한 소통 부탁드립니다.</span>
+채팅 분석 과정에서 확인되는 채팅 횟수 및 활동 정보는 오직 채팅방 관리 목적으로만 사용되며, 외부에 공개·공유되지 않습니다.
+해당 운영 방침에 동의하기 어려우신 경우 채팅방 참여가 제한될 수 있습니다.</span>
+        </div>
       </div>
 
       <div class="rule">
         <div class="num">6</div>
-        <div class="content"><span class="hl">술·담배 이야기는 채팅창에 올리지 말아주세요.</span>
-임신 준비 중인 만큼 개인 음주 및 흡연이 참기 힘드실때 혼자만 생각 부탁드립니다.</div>
+        <div class="content">
+          <span class="headline">술·담배 이야기는 채팅창에 올리지 말아주세요.</span>
+          <span class="desc">임신을 준비하는 공간인 만큼, 개인적으로 음주 및 흡연을 참기 힘드실 때에는 채팅방에서는 언급을 자제해주세요.</span>
+        </div>
       </div>
 
       <div class="rule">
         <div class="num">7</div>
-        <div class="content"><span class="hl">질문에 답변을 받으셨다면 꼭 확인</span>해주시고 질문전 공식 사이트나 검색창 확인 해보시고 질문 부탁드립니다.
-채팅 벽타기를 하더라도 답변을 다 읽고, 그래도 모르실 때 다시 질문해주세요.</div>
+        <div class="content">
+          <span class="headline">광고·홍보는 사전 문의 필수입니다.</span>
+          <span class="desc">방장 프로필을 통해 사전 문의 후 진행해주세요.</span>
+        </div>
       </div>
 
-      <div class="rule">
-        <div class="num">8</div>
-        <div class="content"><span class="hl-color">채팅방에 임밍아웃 혹은 병원 확인을 하신 분은 임신&육아방 입장 전까지 임신 근황은 급한 질문이 아닌 이상 조금만 배려 부탁드려요 👼🏻🙏🏻</span></div>
-      </div>
-
-      <div class="rule">
-        <div class="num">9</div>
-        <div class="content"><span class="hl">입장 후 주 1회 이상 채팅 참여를 부탁드립니다</span> 😊
-우리방은 채팅 분석기를 통해 마지막 채팅일을 확인하고 있으며, 장기간 미활동 인원은 사전 예고 없이 정리될 수 있습니다. <span class="hl">소통방에 입장하신 만큼 다양한 정보와 경험을 함께 나누며 활발한 소통 부탁드립니다.</span> 채팅 분석 과정에서 확인되는 채팅 횟수 및 활동 정보는 오직 채팅방 관리 목적으로만 사용되며, 외부에 공개·공유되지 않습니다. 해당 운영 방침에 동의하기 어려우신 경우 채팅방 참여가 제한될 수 있습니다.
-서로 도움이 되는 좋은 방을 함께 만들어가요 💕</div>
-      </div>
+      <div class="closing">서로 도움이 되는 좋은 방을 함께 만들어가요. 💕</div>
 
       <div class="warning-box">
-        ⚠️ 위 규칙, 임테기 판독 요청 안내가 반복적으로 지켜지지 않거나<br>
-        원활한 소통이 어렵다고 판단될 경우,<br>
-        별도 통보 없이 강퇴 처리될 수 있습니다.
+        ⚠️ 위 규칙 및 임테기 판독 요청 안내가 반복적으로 지켜지지 않거나,<br>
+        원활한 소통이 어렵다고 판단될 경우 별도 통보 없이 강퇴 처리될 수 있습니다.
       </div>
     </div>
 
-    <div class="footer">
-      <div class="clovers">🍀 🍀 🍀</div>
-      임준출육
-    </div>
+    <a class="cta" href="https://open.kakao.com/o/gRFpJQdi" target="_blank" rel="noopener">임준출육 채팅방 바로가기</a>
+
+    <div class="footer">© All content is protected by copyright.</div>
   </div>
 </body>
 </html>
